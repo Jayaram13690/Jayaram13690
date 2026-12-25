@@ -1,5 +1,7 @@
 # Hi, I'm Jayaram Bantumilli 👋
 
+![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&width=600&lines=Associate+AI+Engineer;Building+AI+agents+with+Python;RAG+%7C+MCP+%7C+Multi-Agent+Systems;AWS+and+Azure)
+
 ### Associate AI Engineer · Generative AI · AI Agents · RAG · MCP
 
 I build AI agents and LLM-powered applications with Python and FastAPI on AWS and Azure. I currently work as an Associate AI Engineer at Tachyon.
